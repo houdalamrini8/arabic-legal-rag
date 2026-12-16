@@ -12,7 +12,7 @@ Système de **Retrieval-Augmented Generation (RAG)** pour interroger des documen
 Le projet combine **recherche sémantique (BGE-M3)** et **recherche lexicale (TF-IDF)** puis génère une réponse
 **uniquement à partir des passages retrouvés**, avec citations et contrôle de fiabilité.
 
-> 👤 **Auteur : [Votre Nom](https://www.linkedin.com/in/VOTRE-PROFIL)** — connectons-nous sur LinkedIn !
+> 👤 **Auteur : LAMRINI Houda(www.linkedin.com/in/houda-lamrini-54467239b)** — connectons-nous sur LinkedIn !
 
 ---
 
@@ -128,13 +128,6 @@ python -m unittest discover -s tests -v
 └── tests/                  # tests unitaires
 ```
 
-## ⚠️ Limites connues
-
-- **PDF scannés** (images) : aucun texte extrait, un OCR serait nécessaire.
-- Le jeu d'évaluation généré par Qwen est **synthétique** : complétez-le avec des questions rédigées à la main.
-- Le score d'ancrage est **lexical** : il détecte les ajouts non présents dans les sources, pas les contresens.
-- **Outil pédagogique** : les réponses ne constituent pas un avis juridique.
-
 ## 🗺️ Pistes d'amélioration
 
 - OCR pour les PDF scannés
@@ -145,12 +138,6 @@ python -m unittest discover -s tests -v
 ## 👤 Auteur
 
 **Votre Nom**
-- 💼 LinkedIn : [linkedin.com/in/VOTRE-PROFIL](https://www.linkedin.com/in/VOTRE-PROFIL)
-- 🐙 GitHub : [@VOTRE-UTILISATEUR](https://github.com/VOTRE-UTILISATEUR)
-- ✉️ Email : votre.email@exemple.com
+- 💼 LinkedIn : www.linkedin.com/in/houda-lamrini-54467239b .
+- ✉️ Email : houdalamrini4@gmail.com
 
-⭐ Si ce projet vous est utile, n'hésitez pas à lui laisser une étoile !
-
-## 📄 Licence
-
-Distribué sous licence MIT (à adapter selon votre choix).
