@@ -1,0 +1,13 @@
+# Kaggle fournit déjà torch / numpy / scikit-learn / pandas ; installer le reste :
+gradio>=5.0,<6
+sentence-transformers>=3.0
+transformers>=4.45
+accelerate>=0.34
+bitsandbytes>=0.43      # uniquement si load_4bit=True (Qwen 7B)
+pypdfium2
+pdfplumber
+pypdf
+python-docx
+scikit-learn
+pandas
+numpy
