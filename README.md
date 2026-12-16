@@ -1,10 +1,4 @@
-# ⚖️ Arabic Legal RAG — BGE-M3 · Qwen · TF-IDF
-
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
-![Gradio](https://img.shields.io/badge/UI-Gradio%205-F97316)
-![Model](https://img.shields.io/badge/LLM-Qwen2.5-6D28D9)
-![Embeddings](https://img.shields.io/badge/Embeddings-BGE--M3-059669)
-![Kaggle](https://img.shields.io/badge/Run%20on-Kaggle%20GPU-20BEFF?logo=kaggle&logoColor=white)
+#  Arabic Legal RAG — BGE-M3 · Qwen · TF-IDF
 
 Système de **Retrieval-Augmented Generation (RAG)** pour interroger des documents juridiques **en arabe**
 (chambre immobilière et chambre du statut personnel / succession), avec une application web interactive.
@@ -26,7 +20,7 @@ Le projet combine **recherche sémantique (BGE-M3)** et **recherche lexicale (TF
 - **Interface Gradio en 5 onglets** (design sombre « Aurore »), chat en streaming, sources surlignées.
 - **Évaluation intégrée** : Hit@k et MRR pour dense vs TF-IDF vs hybride.
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 PDF / DOCX / TXT / ZIP / RAR
@@ -49,7 +43,7 @@ Chunks (1200 car., découpage par phrases, recouvrement 200, n° de page conserv
 2. **Preuves** : surlignage des phrases les plus proches de la question dans chaque source.
 3. **Contrôle de fiabilité** : score d'ancrage de la réponse.
 
-## 🖥️ Interface
+##  Interface
 
 | Onglet | Contenu |
 |---|---|
@@ -62,7 +56,7 @@ Chunks (1200 car., découpage par phrases, recouvrement 200, n° de page conserv
 <!-- 📸 Ajoutez une capture d'écran : docs/screenshot.png -->
 <!-- ![Aperçu](docs/screenshot.png) -->
 
-## 🚀 Démarrage rapide
+##  Démarrage rapide
 
 ### Option 1 — Kaggle (recommandée, GPU gratuit)
 
@@ -128,14 +122,14 @@ python -m unittest discover -s tests -v
 └── tests/                  # tests unitaires
 ```
 
-## 🗺️ Pistes d'amélioration
+##  Pistes d'amélioration
 
 - OCR pour les PDF scannés
 - Reranker (cross-encoder) après la recherche hybride
 - Jeu d'évaluation annoté manuellement
 - Déploiement (Hugging Face Spaces / Docker)
 
-## 👤 Auteur
+##  Auteur
 
 **Votre Nom**
 - 💼 LinkedIn : www.linkedin.com/in/houda-lamrini-54467239b .
